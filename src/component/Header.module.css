@@ -1,0 +1,15 @@
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: var(--neutral-100);
+}
+.box:hover {
+  cursor: pointer;
+  background-color: var(--neutral-300);
+}

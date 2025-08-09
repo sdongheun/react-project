@@ -1,0 +1,30 @@
+.topMargin {
+  margin-top: 70px;
+}
+.flex {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+.border {
+  border-radius: 30px;
+  font-size: 20px;
+  font-weight: 400;
+  padding: 10px 20px;
+  background-color: var(--neutral-0);
+  margin-left: 20px;
+  transition: all 0.3s ease;
+  border: 3px solid var(--neutral-300);
+}
+.border:hover {
+  cursor: pointer;
+  outline: 3px solid var(--red-500);
+}
+
+.bottomMargin {
+  margin-bottom: 40px;
+}
+.select {
+  background-color: var(--red-500);
+  color: var(--neutral-0);
+}
